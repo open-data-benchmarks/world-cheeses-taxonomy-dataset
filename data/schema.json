@@ -1,0 +1,106 @@
+{
+  "repo": "world-cheeses-taxonomy-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "cheeses.parquet",
+      "rows": 1187,
+      "bytes": 64809,
+      "columns": [
+        {
+          "column": "cheese",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "milk",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "region",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "fat_content",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "calcium_content",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "texture",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "flavor",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aroma",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "vegetarian",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "vegan",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "synonyms",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "alt_spellings",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "producers",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
